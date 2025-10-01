@@ -8,6 +8,7 @@ public class Circle extends Shape {
         this.radius = radius;
     }
 
+
     @Override
     public void draw() {
         renderer.renderCircle(x, y, radius);
